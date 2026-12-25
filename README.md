@@ -113,6 +113,6 @@ Initial release plus the 2026-09-29 update: scripts + aggregate results for **ei
 
 ## License & provenance
 
-- MIT — see [`LICENSE`](LICENSE).
+- MITNC-1.1 (MIT + No Capture License, source-available) — see [`LICENSE`](LICENSE).
 - Development assisted by AI tooling; every number above is reproducible from the shipped scripts against the per-suite result files.
 - TetraJev is an independent research project, not affiliated with TypeSafe AI. "Jev" in the name refers to the decision-benchmark lineage the wider community compares against.
